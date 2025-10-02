@@ -1,0 +1,59 @@
+# Claude Code Configuration for My Starter Project
+# Configuration for Claude AI assistant integration
+
+# Project Context
+project_name: My Starter Project
+author: Your Name
+description: A new project
+
+# Important Files (Claude will prioritize these)
+context_files:
+  - README.md
+  - .env.example
+  - package.json
+  - requirements.txt
+
+# Coding Standards
+coding_style:
+  language: auto-detect
+  formatting: consistent
+  comments: meaningful
+  documentation: comprehensive
+
+# Instructions for Claude
+instructions: |
+  This is My Starter Project.
+
+  When working on this project:
+  - Follow existing code style and patterns
+  - Write clear, maintainable code
+  - Add comments for complex logic
+  - Update README.md when adding features
+  - Keep .env.example in sync with new environment variables
+  - Write tests for new functionality
+
+  Project Structure:
+  - Configuration files at root
+  - Source code should be well-organized
+  - Environment variables in .env (not tracked)
+
+  Before making changes:
+  - Review existing code patterns
+  - Check README.md for project conventions
+  - Ensure changes align with project goals
+
+# Preferences
+preferences:
+  verbose: false
+  suggest_improvements: true
+  explain_changes: true
+  safety_checks: true
+
+# Excluded Patterns (in addition to .gitignore)
+exclude:
+  - "*.log"
+  - "node_modules/"
+  - "__pycache__/"
+  - ".env"
+  - "dist/"
+  - "build/"

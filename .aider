@@ -1,0 +1,29 @@
+# Aider AI Configuration for My Starter Project
+# https://aider.chat/docs/config.html
+
+# Model Configuration
+model: gpt-4
+edit-format: diff
+stream: true
+pretty: true
+show-diffs: true
+
+# Git Integration
+auto-commits: true
+dirty-commits: true
+attribute-author: true
+attribute-committer: false
+
+# File Management
+read: README.md .env.example
+# watch-files: true
+
+# Code Style
+# lint: true
+# test-cmd: npm test
+
+# Personality
+# message-file: .aider-prompt.md
+
+# Exclude patterns
+# .gitignore patterns are automatically respected
